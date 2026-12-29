@@ -1,0 +1,6 @@
+{
+  "name": "Maison Anwar",
+  "description": "Luxury designer beauty salon, bridal makeup studio, hair couture, and skin atelier with full service pricing and appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
